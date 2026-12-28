@@ -1,3 +1,36 @@
+/* ===== Intro: Passport & Boarding Pass ===== */
+(function initIntro(){
+  const overlay = document.getElementById('introOverlay');
+  if (!overlay) return;
+  const stageCover = document.getElementById('introStageCover');
+  const stageContent = document.getElementById('introStageContent');
+  const passportBtn = document.getElementById('introPassportBtn');
+  const ticketBtn = document.getElementById('introTicketBtn');
+  if (!stageCover || !stageContent || !passportBtn || !ticketBtn) return;
+
+  document.body.classList.add('intro-lock');
+
+  passportBtn.addEventListener('click', () => {
+    passportBtn.disabled = true;
+    stageCover.classList.add('opening');
+    setTimeout(() => {
+      stageCover.classList.add('is-hidden');
+      stageContent.classList.remove('is-hidden');
+      stageContent.setAttribute('aria-hidden', 'false');
+      requestAnimationFrame(() => stageContent.classList.add('is-visible'));
+    }, 720);
+  });
+
+  ticketBtn.addEventListener('click', () => {
+    ticketBtn.disabled = true;
+    overlay.classList.add('is-closing');
+    setTimeout(() => {
+      overlay.remove();
+      document.body.classList.remove('intro-lock');
+    }, 520);
+  });
+})();
+
 const STORAGE_KEY = 'jingqiWeddingApp_v1';
 const defaultData = { memo:'', myFlights:[] };
 let data;
