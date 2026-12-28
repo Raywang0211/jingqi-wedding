@@ -66,7 +66,7 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .bp-value{ font-family:'Noto Serif TC',serif; font-size:1.1rem; font-weight:700; color:#35413B; margin-top:.15rem; letter-spacing:.04em; }
 .bp-route{ display:flex; align-items:center; justify-content:space-between; gap:.4rem; margin-top:1.3rem; }
 .bp-city{ flex:1; text-align:center; }
-.bp-code{ font-family:'Noto Serif TC',serif; font-size:1.9rem; font-weight:700; color:#35413B; letter-spacing:.03em; line-height:1; }
+.bp-code{ font-family:'Noto Serif TC',serif; font-size:1.5rem; font-weight:700; color:#35413B; letter-spacing:.03em; line-height:1; }
 .bp-city-name{ font-size:.62rem; color:#9CA89A; margin-top:.3rem; }
 .bp-time-label{ font-size:.58rem; letter-spacing:.06em; color:#B23A32; margin-top:.6rem; line-height:1.6; }
 .bp-time-label span{ font-size:.84rem; font-weight:700; display:block; }
@@ -75,7 +75,7 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .bp-couple{ display:flex; justify-content:space-between; gap:1rem; text-align:center; margin-top:.4rem; }
 .bp-person{ flex:1; }
 .bp-role{ font-size:.64rem; letter-spacing:.2em; color:#9CA89A; }
-.bp-name{ font-family:'Noto Serif TC',serif; font-size:1.8rem; color:#B23A32; margin-top:.3rem; font-weight:700; letter-spacing:.02em; }
+.bp-name{ font-family:'Noto Serif TC',serif; font-size:1.8rem; color:#222222; margin-top:.3rem; font-weight:700; letter-spacing:.02em; }
 .bp-parents{ display:flex; justify-content:space-between; gap:1rem; text-align:center; margin-top:1rem; font-size:.7rem; color:#7D8B76; }
 .bp-parent-name{ margin-top:.15rem; color:#4A564A; }
 .bp-invite{ display:flex; align-items:center; justify-content:center; gap:.6rem; margin:1.1rem 0; }
