@@ -29,11 +29,11 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .intro-overlay{ position:fixed; inset:0; z-index:100; background:#F4EFDF; background-image:radial-gradient(rgba(91,108,87,.10) .7px, transparent .7px); background-size:16px 16px; transition:opacity .5s ease, transform .5s ease; }
 .intro-overlay.is-closing{ opacity:0; transform:scale(1.04); pointer-events:none; }
 
-.intro-stage-cover{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; padding:1.5rem; perspective:1700px; transition:opacity .35s ease .55s; }
+.intro-stage-cover{ position:absolute; inset:0; z-index:2; display:flex; align-items:center; justify-content:center; padding:1.5rem; perspective:1700px; background:#F4EFDF; background-image:radial-gradient(rgba(91,108,87,.10) .7px, transparent .7px); background-size:16px 16px; transition:opacity .3s ease .18s; }
 .intro-stage-cover.opening{ opacity:0; pointer-events:none; }
 .intro-stage-cover.is-hidden{ display:none; }
 
-.passport-cover{ width:min(80vw,300px); aspect-ratio:11/15.5; background:linear-gradient(160deg,#3E5749,#2C3A30); border-radius:1.2rem; border:2px solid rgba(209,168,91,.55); box-shadow:0 30px 70px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.08); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.3rem; padding:2rem 1.5rem; color:#F4EFDF; position:relative; cursor:pointer; transform-origin:left center; backface-visibility:hidden; transition:transform .85s cubic-bezier(.6,0,.4,1); will-change:transform; }
+.passport-cover{ width:min(80vw,300px); aspect-ratio:11/15.5; background:linear-gradient(160deg,#3E5749,#2C3A30); border-radius:1.2rem; border:2px solid rgba(209,168,91,.55); box-shadow:0 30px 70px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.08); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.3rem; padding:2rem 1.5rem; color:#F4EFDF; position:relative; cursor:pointer; transform-origin:left center; backface-visibility:hidden; transition:transform .55s cubic-bezier(.22,1,.36,1); will-change:transform; }
 .passport-cover::before{ content:""; position:absolute; inset:10px; border:1px solid rgba(209,168,91,.35); border-radius:.9rem; pointer-events:none; }
 .passport-cover::after{ content:""; position:absolute; top:10px; bottom:10px; left:0; width:3px; background:linear-gradient(90deg,rgba(0,0,0,.35),transparent); }
 .intro-stage-cover.opening .passport-cover{ transform:rotateY(-112deg); }
@@ -46,13 +46,11 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .passport-date{ font-size:.72rem; letter-spacing:.3em; color:rgba(244,239,223,.7); margin-top:.35rem; }
 .passport-hint{ margin-top:1.2rem; font-size:.64rem; letter-spacing:.14em; color:rgba(244,239,223,.65); display:inline-flex; align-items:center; gap:.4rem; animation:float 2.6s ease-in-out infinite; }
 
-.intro-stage-content{ position:absolute; inset:0; overflow-y:auto; -webkit-overflow-scrolling:touch; opacity:0; transition:opacity .5s ease .08s; }
-.intro-stage-content.is-hidden{ display:none; }
-.intro-stage-content.is-visible{ opacity:1; }
+.intro-stage-content{ position:absolute; inset:0; z-index:1; overflow-y:auto; -webkit-overflow-scrolling:touch; }
 .intro-scroll{ min-height:100%; display:flex; flex-direction:column; align-items:center; }
 
 .intro-ticket-wrap{ display:flex; flex-direction:column; align-items:center; padding:3.4rem 1.25rem 1.5rem; width:100%; }
-.boarding-pass{ width:min(88vw,360px); background:#FFFDF7; border-radius:1.6rem; position:relative; box-shadow:0 30px 70px rgba(50,66,57,.28); border:1px solid rgba(221,213,195,.8); padding:0; text-align:left; cursor:pointer; overflow:hidden; transform:scale(.92); opacity:0; animation:ticketIn .6s ease .15s forwards; }
+.boarding-pass{ width:min(88vw,360px); background:#FFFDF7; border-radius:1.6rem; position:relative; box-shadow:0 30px 70px rgba(50,66,57,.28); border:1px solid rgba(221,213,195,.8); padding:0; text-align:left; cursor:pointer; overflow:hidden; transform:scale(.94); opacity:0; animation:ticketIn .4s ease forwards; }
 @keyframes ticketIn{ to{ transform:scale(1); opacity:1; } }
 .boarding-pass-band{ height:.6rem; background:repeating-linear-gradient(135deg,#AFC9D0 0 8px,#DDE9EC 8px 16px); }
 .boarding-pass-inner{ padding:1.6rem 1.5rem 1.2rem; }

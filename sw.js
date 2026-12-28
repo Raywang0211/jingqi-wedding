@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jingqi-wedding-v3';
+const CACHE_NAME = 'jingqi-wedding-v4';
 const ASSETS = [
   './',
   './index.html',
@@ -6,6 +6,9 @@ const ASSETS = [
   './script.js',
   './manifest.json',
   './image/web/hero.webp',
+  './image/web/wedding-couple-1.jpg',
+  './image/web/wedding-couple-2.jpg',
+  './image/web/wedding-couple-3.jpg',
   './image/web/trip-map.jpg',
   './image/web/lover-lane.jpg',
   './image/web/senado-square.jpg',

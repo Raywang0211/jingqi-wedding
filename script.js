@@ -10,15 +10,18 @@
 
   document.body.classList.add('intro-lock');
 
+  const introPhotoImg = document.getElementById('introWeddingPhoto');
+  if (introPhotoImg && introPhotoImg.dataset.photos) {
+    const photos = introPhotoImg.dataset.photos.split(',').map(s => s.trim()).filter(Boolean);
+    if (photos.length) introPhotoImg.src = photos[Math.floor(Math.random() * photos.length)];
+  }
+
   passportBtn.addEventListener('click', () => {
     passportBtn.disabled = true;
     stageCover.classList.add('opening');
-    setTimeout(() => {
-      stageCover.classList.add('is-hidden');
-      stageContent.classList.remove('is-hidden');
-      stageContent.setAttribute('aria-hidden', 'false');
-      requestAnimationFrame(() => stageContent.classList.add('is-visible'));
-    }, 720);
+    stageContent.removeAttribute('aria-hidden');
+    stageContent.removeAttribute('inert');
+    setTimeout(() => { stageCover.classList.add('is-hidden'); }, 520);
   });
 
   ticketBtn.addEventListener('click', () => {

@@ -38,7 +38,7 @@
         <span class="passport-hint"><i class="fa-solid fa-hand-pointer"></i> 輕觸開啟 · TAP TO OPEN</span>
       </button>
     </div>
-    <div id="introStageContent" class="intro-stage-content is-hidden" aria-hidden="true">
+    <div id="introStageContent" class="intro-stage-content" aria-hidden="true" inert>
       <div class="intro-scroll">
         <div class="intro-ticket-wrap">
           <button type="button" id="introTicketBtn" class="boarding-pass" aria-label="點擊機票進入網站">
@@ -92,8 +92,8 @@
         <div class="intro-scroll-hint"><i class="fa-solid fa-chevron-down"></i><span>向下捲動 · Scroll Down</span></div>
         <div class="intro-photo-section">
           <div class="intro-photo-frame">
-            <div class="intro-photo-placeholder"><i class="fa-solid fa-camera-retro"></i><p>婚紗照敬請期待</p></div>
-            <img src="image/web/wedding-couple.jpg" alt="菁騏婚紗照" onerror="this.remove()" />
+            <div class="intro-photo-placeholder"><i class="fa-solid fa-camera-retro"></i><p>婚紗照</p></div>
+            <img id="introWeddingPhoto" alt="菁騏婚紗照" data-photos="image/web/wedding-couple-1.jpg,image/web/wedding-couple-2.jpg,image/web/wedding-couple-3.jpg" onerror="this.remove()" />
           </div>
         </div>
       </div>
