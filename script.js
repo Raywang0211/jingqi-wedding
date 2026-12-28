@@ -18,7 +18,7 @@
       stageContent.classList.remove('is-hidden');
       stageContent.setAttribute('aria-hidden', 'false');
       requestAnimationFrame(() => stageContent.classList.add('is-visible'));
-    }, 560);
+    }, 720);
   });
 
   ticketBtn.addEventListener('click', () => {
