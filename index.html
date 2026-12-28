@@ -16,15 +16,65 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <script>
-    tailwind.config = { theme: { extend: { colors: { ink:'#35413B', rice:'#F4EFDF', paper:'#FFFDF7', sage:'#76866C', moss:'#3E5749', clay:'#B66E55', line:'#DDD5C3', sky:'#AFC9D0', gold:'#D1A85B' }, fontFamily: { sans:['Noto Sans TC','sans-serif'], serif:['Noto Serif TC','serif'] }, boxShadow:{ soft:'0 18px 50px rgba(62,87,73,.12)', lift:'0 24px 70px rgba(50,66,57,.18)' } } } };
+    tailwind.config = { theme: { extend: { colors: { ink:'#35413B', rice:'#F4EFDF', paper:'#FFFDF7', sage:'#76866C', moss:'#3E5749', clay:'#B66E55', line:'#DDD5C3', sky:'#AFC9D0', gold:'#D1A85B' }, fontFamily: { sans:['Noto Sans TC','sans-serif'], serif:['Noto Serif TC','serif'], script:['Dancing Script','cursive'] }, boxShadow:{ soft:'0 18px 50px rgba(62,87,73,.12)', lift:'0 24px 70px rgba(50,66,57,.18)' } } } };
   </script>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body class="font-sans text-ink min-h-screen pb-24 md:pb-8">
+  <noscript><style>#introOverlay{display:none!important}</style></noscript>
+  <div id="introOverlay" class="intro-overlay" role="dialog" aria-modal="true" aria-label="婚禮邀請開場動畫">
+    <div id="introStageCover" class="intro-stage-cover">
+      <button type="button" id="introPassportBtn" class="passport-cover" aria-label="開啟電子登機證">
+        <span class="passport-emblem"><i class="fa-solid fa-heart"></i></span>
+        <p class="passport-kicker">ELECTRONIC BOARDING PASS</p>
+        <h2 class="passport-title">WEDDING<br />PASSPORT</h2>
+        <div class="passport-divider"></div>
+        <p class="passport-names">王家騏 <span>&amp;</span> 廖菁菁</p>
+        <p class="passport-date">23 · 01 · 2027</p>
+        <span class="passport-hint"><i class="fa-solid fa-hand-pointer"></i> 輕觸開啟 · TAP TO OPEN</span>
+      </button>
+    </div>
+    <div id="introStageContent" class="intro-stage-content is-hidden" aria-hidden="true">
+      <div class="intro-scroll">
+        <div class="intro-ticket-wrap">
+          <button type="button" id="introTicketBtn" class="boarding-pass" aria-label="點擊機票進入網站">
+            <div class="boarding-pass-band"></div>
+            <div class="boarding-pass-inner">
+              <p class="bp-kicker">BOARDING PASS · TPE <i class="fa-solid fa-plane"></i> MFM</p>
+              <div class="bp-divider"></div>
+              <div class="bp-couple">
+                <div class="bp-person"><p class="bp-role">新郎</p><p class="bp-name">王家騏</p></div>
+                <div class="bp-person"><p class="bp-role">新娘</p><p class="bp-name">廖菁菁</p></div>
+              </div>
+              <div class="bp-parents">
+                <div><p class="bp-role">男方家長</p><p class="bp-parent-name">王萬福・吳淑梅</p></div>
+                <div><p class="bp-role">女方家長</p><p class="bp-parent-name">廖紹均・王琼芳</p></div>
+              </div>
+              <div class="bp-invite"><span></span><span class="bp-invite-badges"><em>誠</em><em>摯</em><em>邀</em><em>請</em></span><span></span></div>
+              <p class="bp-script-date">23rd January 2027</p>
+              <p class="bp-time">18:00 賓客入席 · 19:00 婚宴開席</p>
+              <p class="bp-venue">澳門雅辰酒店 錢納利廳</p>
+              <p class="bp-venue-en">Artyzen Grand Lapa Macau, Chinnery Ballroom</p>
+            </div>
+            <div class="boarding-pass-perforation"></div>
+            <div class="boarding-pass-stub"><i class="fa-solid fa-plane-departure"></i><i class="fa-solid fa-heart"></i><i class="fa-solid fa-plane-arrival"></i></div>
+          </button>
+          <p class="intro-ticket-caption"><i class="fa-solid fa-hand-pointer mr-1"></i>輕觸機票，啟程前往婚禮現場</p>
+        </div>
+        <div class="intro-scroll-hint"><i class="fa-solid fa-chevron-down"></i><span>向下捲動 · Scroll Down</span></div>
+        <div class="intro-photo-section">
+          <div class="intro-photo-frame">
+            <div class="intro-photo-placeholder"><i class="fa-solid fa-camera-retro"></i><p>婚紗照敬請期待</p></div>
+            <img src="image/web/wedding-couple.jpg" alt="菁騏婚紗照" onerror="this.remove()" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
   <header class="max-w-7xl mx-auto px-4 md:px-6 pt-4 md:pt-7">
     <div class="hero relative overflow-hidden rounded-[1.8rem] md:rounded-[2.5rem] shadow-lift border-[6px] border-paper">
       <img src="image/web/hero.webp" alt="手繪風格的澳門婚禮旅行街景" class="absolute inset-0 w-full h-full object-cover object-center" />
