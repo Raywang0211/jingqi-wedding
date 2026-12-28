@@ -50,44 +50,44 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .intro-scroll{ min-height:100%; display:flex; flex-direction:column; align-items:center; }
 
 .intro-ticket-wrap{ display:flex; flex-direction:column; align-items:center; padding:3.4rem 1.25rem 1.5rem; width:100%; }
-.boarding-pass{ width:min(88vw,360px); background:#FFFDF7; border-radius:1.6rem; position:relative; box-shadow:0 30px 70px rgba(50,66,57,.28); border:1px solid rgba(221,213,195,.8); padding:0; text-align:left; cursor:pointer; overflow:hidden; transform:scale(.94); opacity:0; animation:ticketIn .4s ease forwards; }
+.boarding-pass{ width:min(88vw,360px); background:#FFF8EA; border-radius:1.6rem; position:relative; box-shadow:0 30px 70px rgba(50,66,57,.28); border:1px solid rgba(209,168,91,.45); padding:0; text-align:left; cursor:pointer; overflow:hidden; transform:scale(.94); opacity:0; animation:ticketIn .4s ease forwards; }
 @keyframes ticketIn{ to{ transform:scale(1); opacity:1; } }
-.boarding-pass-band{ height:.6rem; background:repeating-linear-gradient(135deg,#AFC9D0 0 8px,#DDE9EC 8px 16px); }
+.boarding-pass-band{ height:.7rem; background-color:#1F4E79; background-image:linear-gradient(45deg,rgba(255,255,255,.92) 25%,transparent 25%),linear-gradient(-45deg,rgba(255,255,255,.92) 25%,transparent 25%),linear-gradient(45deg,transparent 75%,rgba(255,255,255,.92) 75%),linear-gradient(-45deg,transparent 75%,rgba(255,255,255,.92) 75%); background-size:14px 14px; background-position:0 0,0 7px,7px -7px,-7px 0; }
 .boarding-pass-inner{ padding:1.6rem 1.5rem 1.2rem; }
 .bp-kicker{ font-size:.64rem; letter-spacing:.24em; color:#9CA89A; text-align:center; font-weight:600; }
 .bp-airline{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.4rem .6rem; margin-top:.6rem; }
 .bp-airline-name{ font-size:.82rem; font-weight:700; color:#35413B; letter-spacing:.02em; display:inline-flex; align-items:center; gap:.4rem; white-space:nowrap; }
-.bp-airline-name i{ color:#76866C; font-size:.78rem; }
+.bp-airline-name i{ color:#1F4E79; font-size:.78rem; }
 .bp-airline-zh{ font-weight:500; color:#76866C; font-size:.74rem; }
 .bp-class-badge{ font-size:.56rem; letter-spacing:.12em; color:#B8862E; border:1px solid #D1A85B; border-radius:999px; padding:.2rem .55rem; white-space:nowrap; }
-.bp-divider{ width:2.6rem; height:1px; background:#DDD5C3; margin:.9rem auto; }
+.bp-divider{ width:2.6rem; height:1px; background:#E0C994; margin:.9rem auto; }
 .bp-grid{ display:grid; grid-template-columns:1fr 1fr; gap:.8rem; }
 .bp-label{ font-size:.6rem; letter-spacing:.12em; color:#9CA89A; }
 .bp-value{ font-family:'Noto Serif TC',serif; font-size:1.1rem; font-weight:700; color:#35413B; margin-top:.15rem; letter-spacing:.04em; }
 .bp-route{ display:flex; align-items:center; justify-content:space-between; gap:.4rem; margin-top:1.3rem; }
 .bp-city{ flex:1; text-align:center; }
 .bp-code{ font-family:'Noto Serif TC',serif; font-size:1.9rem; font-weight:700; color:#35413B; letter-spacing:.03em; line-height:1; }
-.bp-city-name{ font-size:.66rem; color:#9CA89A; margin-top:.3rem; }
+.bp-city-name{ font-size:.62rem; color:#9CA89A; margin-top:.3rem; }
 .bp-time-label{ font-size:.58rem; letter-spacing:.06em; color:#B23A32; margin-top:.6rem; line-height:1.6; }
 .bp-time-label span{ font-size:.84rem; font-weight:700; display:block; }
-.bp-route-line{ flex:none; width:3.2rem; height:1px; background:repeating-linear-gradient(90deg,#DDD5C3 0 6px,transparent 6px 11px); position:relative; }
-.bp-route-line i{ position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#AFC9D0; background:#FFFDF7; font-size:1rem; padding:0 .25rem; }
+.bp-route-line{ flex:none; width:3.2rem; height:1px; background:repeating-linear-gradient(90deg,#C7D9E3 0 6px,transparent 6px 11px); position:relative; }
+.bp-route-line i{ position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#1F4E79; background:#FFF8EA; font-size:1rem; padding:0 .25rem; }
 .bp-couple{ display:flex; justify-content:space-between; gap:1rem; text-align:center; margin-top:.4rem; }
 .bp-person{ flex:1; }
 .bp-role{ font-size:.64rem; letter-spacing:.2em; color:#9CA89A; }
-.bp-name{ font-family:'Noto Serif TC',serif; font-size:1.35rem; color:#B23A32; margin-top:.25rem; font-weight:700; }
+.bp-name{ font-family:'Noto Serif TC',serif; font-size:1.8rem; color:#B23A32; margin-top:.3rem; font-weight:700; letter-spacing:.02em; }
 .bp-parents{ display:flex; justify-content:space-between; gap:1rem; text-align:center; margin-top:1rem; font-size:.7rem; color:#7D8B76; }
 .bp-parent-name{ margin-top:.15rem; color:#4A564A; }
 .bp-invite{ display:flex; align-items:center; justify-content:center; gap:.6rem; margin:1.1rem 0; }
-.bp-invite span:not(.bp-invite-badges){ flex:1; height:1px; background:#DDD5C3; }
+.bp-invite span:not(.bp-invite-badges){ flex:1; height:1px; background:#E0C994; }
 .bp-invite-badges{ display:flex; gap:.35rem; flex:none; }
 .bp-invite-badges em{ font-style:normal; width:1.5rem; height:1.5rem; border-radius:50%; border:1px solid #D1A85B; color:#B8862E; font-size:.68rem; display:grid; place-items:center; }
 .bp-script-date{ font-family:'Dancing Script',cursive; font-size:2.1rem; color:#B8862E; text-align:center; margin-top:.2rem; }
-.bp-venue{ text-align:center; font-size:.95rem; font-weight:600; margin-top:.7rem; }
-.bp-venue-en{ text-align:center; font-size:.68rem; color:#9CA89A; margin-top:.15rem; font-style:italic; }
-.boarding-pass-perforation{ border-top:2px dashed #DDD5C3; margin:0 1.2rem; }
+.bp-venue{ text-align:center; font-size:.78rem; font-weight:600; color:#1F4E79; margin-top:.75rem; }
+.bp-venue-en{ text-align:center; font-size:.58rem; color:#9CA89A; margin-top:.1rem; font-style:italic; }
+.boarding-pass-perforation{ border-top:2px dashed #E0C994; margin:0 1.2rem; }
 .boarding-pass-stub{ padding:1rem 0 1.2rem; }
-.bp-barcode{ height:2.1rem; margin:0 1.8rem; background:repeating-linear-gradient(90deg,#35413B 0 2px,transparent 2px 5px,#35413B 7px 8px,transparent 8px 13px,#35413B 13px 16px,transparent 16px 20px); opacity:.5; }
+.bp-barcode{ height:2.1rem; margin:0 1.8rem; background:repeating-linear-gradient(90deg,#1F4E79 0 2px,transparent 2px 5px,#1F4E79 7px 8px,transparent 8px 13px,#1F4E79 13px 16px,transparent 16px 20px); opacity:.55; }
 .bp-barcode-text{ text-align:center; font-size:.58rem; letter-spacing:.16em; color:#9CA89A; margin-top:.55rem; }
 .intro-ticket-caption{ margin-top:1.1rem; font-size:.74rem; letter-spacing:.1em; color:#8A7A5A; display:flex; align-items:center; gap:.3rem; }
 
