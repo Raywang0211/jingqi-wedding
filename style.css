@@ -68,10 +68,12 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .bp-city{ flex:1; text-align:center; }
 .bp-code{ font-family:'Noto Serif TC',serif; font-size:1.5rem; font-weight:700; color:#35413B; letter-spacing:.03em; line-height:1; }
 .bp-city-name{ font-size:.62rem; color:#9CA89A; margin-top:.3rem; }
-.bp-flip{ display:inline-flex; flex-direction:column; align-items:center; gap:.3rem; margin-top:.7rem; }
+.bp-flip{ display:inline-flex; flex-direction:column; align-items:center; gap:.35rem; margin-top:.7rem; }
 .bp-flip-label{ font-size:.58rem; letter-spacing:.2em; color:#9CA89A; }
-.bp-flip-time{ font-family:'Courier New',monospace; font-weight:700; font-size:1.05rem; letter-spacing:.1em; color:#F4EFDF; background:#1C1C1C; border-radius:.3rem; padding:.22rem .5rem; position:relative; box-shadow:0 2px 4px rgba(0,0,0,.25), inset 0 0 0 1px rgba(255,255,255,.06); }
-.bp-flip-time::after{ content:""; position:absolute; left:2px; right:2px; top:50%; height:1px; background:rgba(0,0,0,.45); transform:translateY(-.5px); }
+.bp-flip-time{ display:inline-flex; align-items:center; gap:2px; perspective:260px; }
+.flip-digit{ display:inline-flex; align-items:center; justify-content:center; width:1.05rem; height:1.5rem; background:#1C1C1C; color:#F4EFDF; font-family:'Courier New',monospace; font-weight:700; font-size:1rem; border-radius:.2rem; position:relative; box-shadow:0 2px 4px rgba(0,0,0,.25), inset 0 0 0 1px rgba(255,255,255,.06); transition:transform .09s linear; }
+.flip-digit::after{ content:""; position:absolute; left:2px; right:2px; top:50%; height:1px; background:rgba(0,0,0,.45); pointer-events:none; }
+.flip-colon{ display:inline-flex; align-items:center; justify-content:center; width:.3rem; color:#F4EFDF; font-family:'Courier New',monospace; font-weight:700; font-size:1rem; }
 .bp-route-line{ flex:none; width:3.2rem; height:1px; background:repeating-linear-gradient(90deg,#C7D9E3 0 6px,transparent 6px 11px); position:relative; }
 .bp-route-line i{ position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#1F4E79; background:#FFF8EA; font-size:1rem; padding:0 .25rem; }
 .bp-couple{ display:flex; justify-content:space-between; gap:1rem; text-align:center; margin-top:.4rem; }

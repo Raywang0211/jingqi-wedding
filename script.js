@@ -16,12 +16,56 @@
     if (photos.length) introPhotoImg.src = photos[Math.floor(Math.random() * photos.length)];
   }
 
+  const flipTimeEls = Array.from(document.querySelectorAll('.bp-flip-time'));
+  flipTimeEls.forEach(el => {
+    const final = el.dataset.final || '';
+    el.innerHTML = '';
+    final.split('').forEach(ch => {
+      const span = document.createElement('span');
+      if (ch === ':') {
+        span.className = 'flip-colon';
+        span.textContent = ':';
+      } else {
+        span.className = 'flip-digit';
+        span.textContent = String(Math.floor(Math.random() * 10));
+      }
+      el.appendChild(span);
+    });
+  });
+
+  function playFlipClock(el) {
+    const final = (el.dataset.final || '').split('').filter(ch => ch !== ':');
+    const digitEls = el.querySelectorAll('.flip-digit');
+    const steps = 13;
+    digitEls.forEach((digitEl, idx) => {
+      const finalChar = final[idx];
+      let step = 0;
+      function nextStep() {
+        step++;
+        const isLast = step >= steps;
+        const showChar = isLast ? finalChar : String(Math.floor(Math.random() * 10));
+        digitEl.style.transform = 'rotateX(-90deg)';
+        setTimeout(() => {
+          digitEl.textContent = showChar;
+          digitEl.style.transform = 'rotateX(0deg)';
+        }, 70);
+        if (!isLast) {
+          const progress = step / steps;
+          const delay = 60 + Math.pow(progress, 2) * 260;
+          setTimeout(nextStep, delay);
+        }
+      }
+      setTimeout(nextStep, idx * 50);
+    });
+  }
+
   passportBtn.addEventListener('click', () => {
     passportBtn.disabled = true;
     stageCover.classList.add('opening');
     stageContent.removeAttribute('aria-hidden');
     stageContent.removeAttribute('inert');
     setTimeout(() => { stageCover.classList.add('is-hidden'); }, 520);
+    flipTimeEls.forEach(playFlipClock);
   });
 
   ticketBtn.addEventListener('click', () => {
