@@ -54,6 +54,7 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 @keyframes ticketIn{ to{ transform:scale(1); opacity:1; } }
 .boarding-pass-surface{ background:#FFF8EA; border-radius:1.05rem; overflow:hidden; box-shadow:inset 0 0 0 1px rgba(209,168,91,.4); }
 .boarding-pass-inner{ padding:1.6rem 1.5rem 1.2rem; }
+.bp-col{ display:contents; }
 .bp-kicker{ font-size:.64rem; letter-spacing:.24em; color:#9CA89A; text-align:center; font-weight:600; }
 .bp-airline{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.4rem .6rem; margin-top:.6rem; }
 .bp-airline-name{ font-size:.82rem; font-weight:700; color:#35413B; letter-spacing:.02em; display:inline-flex; align-items:center; gap:.4rem; white-space:nowrap; }
@@ -93,6 +94,18 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .boarding-pass-stub{ padding:1rem 0 1.2rem; }
 .bp-barcode{ height:2.1rem; margin:0 1.8rem; background:repeating-linear-gradient(90deg,#1F4E79 0 2px,transparent 2px 5px,#1F4E79 7px 8px,transparent 8px 13px,#1F4E79 13px 16px,transparent 16px 20px); opacity:.55; }
 .bp-barcode-text{ text-align:center; font-size:.58rem; letter-spacing:.16em; color:#9CA89A; margin-top:.55rem; }
+
+@media (min-width:760px){
+  .boarding-pass{ width:min(88vw,740px); }
+  .boarding-pass-surface{ display:flex; flex-direction:row; align-items:stretch; }
+  .boarding-pass-inner{ flex:1; display:flex; gap:2.2rem; padding:1.9rem 2.1rem; }
+  .bp-col{ display:block; flex:1; min-width:0; }
+  .bp-col-left .bp-divider{ margin:.9rem 0 0; }
+  .bp-col-right .bp-divider{ margin:0 0 .9rem; }
+  .boarding-pass-perforation{ border-top:none; border-left:2px dashed #E0C994; margin:1.3rem 0; width:0; }
+  .boarding-pass-stub{ flex:none; width:180px; padding:1.9rem 1.4rem; display:flex; flex-direction:column; justify-content:center; }
+  .bp-barcode{ margin:0 .2rem; }
+}
 .intro-ticket-caption{ margin-top:1.1rem; font-size:.74rem; letter-spacing:.1em; color:#8A7A5A; display:flex; align-items:center; gap:.3rem; }
 
 .intro-scroll-hint{ text-align:center; font-size:.68rem; letter-spacing:.2em; color:#9CA89A; margin:0 0 2.5rem; display:flex; flex-direction:column; align-items:center; gap:.35rem; animation:float 2.6s ease-in-out infinite; }
