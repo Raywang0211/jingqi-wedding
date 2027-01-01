@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jingqi-wedding-v16';
+const CACHE_NAME = 'jingqi-wedding-v17';
 const ASSETS = [
   './',
   './index.html',
