@@ -80,10 +80,10 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .bp-couple{ display:flex; justify-content:space-between; gap:1rem; text-align:center; margin-top:1.3rem; }
 .bp-person{ flex:1; }
 .bp-role{ font-size:.64rem; letter-spacing:.2em; color:#9CA89A; }
-.bp-name{ font-family:'Noto Serif TC',serif; font-size:1.8rem; color:#222222; margin-top:.3rem; font-weight:700; letter-spacing:.02em; }
+.bp-name{ font-family:'Noto Serif TC',serif; font-size:1.8rem; color:#AF3931; margin-top:.3rem; font-weight:700; letter-spacing:.02em; }
 .bp-parents{ display:flex; justify-content:space-between; gap:1rem; text-align:center; margin-top:1rem; font-size:.7rem; color:#7D8B76; }
 .bp-parents > div{ flex:1; min-width:0; }
-.bp-parent-name{ margin-top:.15rem; color:#4A564A; }
+.bp-parent-name{ margin-top:.15rem; color:#AF3931; }
 .bp-invite{ display:flex; align-items:center; justify-content:center; gap:.6rem; margin:1.1rem 0; }
 .bp-invite span:not(.bp-invite-badges){ flex:1; height:1px; background:#E0C994; }
 .bp-invite-badges{ display:flex; gap:.35rem; flex:none; }
