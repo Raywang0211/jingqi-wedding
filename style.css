@@ -104,8 +104,11 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 @media (min-width:760px){
   .boarding-pass{ width:min(88vw,740px); }
   .boarding-pass-surface{ display:flex; flex-direction:row; align-items:stretch; }
-  .boarding-pass-inner{ flex:1; display:flex; gap:2.2rem; padding:1.9rem 2.1rem; }
+  .boarding-pass-inner{ flex:1; display:flex; gap:2.2rem; padding:1.9rem 2.1rem; position:relative; }
   .bp-col{ display:block; flex:1; min-width:0; }
+  .bp-airline{ justify-content:flex-start; margin-top:.3rem; }
+  .bp-grid{ position:absolute; top:3.16rem; left:calc(50% + 1.1rem); width:calc(50% - 1.1rem); margin-top:0; }
+  .bp-route{ margin-top:5.55rem; }
   .boarding-pass-perforation{ border-top:none; border-left:2px dashed #E0C994; margin:1.3rem 0; width:0; }
   .boarding-pass-perforation::before,
   .boarding-pass-perforation::after{ left:0; top:0; }
