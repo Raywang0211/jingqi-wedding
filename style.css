@@ -50,7 +50,7 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .intro-scroll{ min-height:100%; display:flex; flex-direction:column; align-items:center; }
 
 .intro-ticket-wrap{ display:flex; flex-direction:column; align-items:center; padding:3.4rem 1.25rem 1.5rem; width:100%; }
-.boarding-pass{ width:min(88vw,360px); background-color:#FFFBF2; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='46'%3E%3Crect width='46' height='46' fill='%23FFFBF2'/%3E%3Ccircle cx='23' cy='23' r='16' fill='none' stroke='%231F4E79' stroke-width='1' opacity='.35'/%3E%3Ccircle cx='23' cy='13' r='6' fill='%231F4E79'/%3E%3Ccircle cx='33' cy='23' r='6' fill='%231F4E79'/%3E%3Ccircle cx='23' cy='33' r='6' fill='%231F4E79'/%3E%3Ccircle cx='13' cy='23' r='6' fill='%231F4E79'/%3E%3Ccircle cx='23' cy='23' r='5' fill='%231F4E79'/%3E%3Ccircle cx='23' cy='23' r='2' fill='%23FFFBF2'/%3E%3C/svg%3E"); background-size:20px 20px; border-radius:1.6rem; position:relative; box-shadow:0 30px 70px rgba(50,66,57,.28); border:1px solid rgba(31,78,121,.35); padding:20px; text-align:left; cursor:pointer; overflow:hidden; transform:scale(.94); opacity:0; animation:ticketIn .4s ease forwards; }
+.boarding-pass{ width:min(88vw,360px); background-color:#FFFBF2; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='46'%3E%3Crect width='46' height='46' fill='%23FFFBF2'/%3E%3Ccircle cx='23' cy='23' r='16' fill='none' stroke='%231F4E79' stroke-width='1' opacity='.35'/%3E%3Ccircle cx='23' cy='13' r='6' fill='%231F4E79'/%3E%3Ccircle cx='33' cy='23' r='6' fill='%231F4E79'/%3E%3Ccircle cx='23' cy='33' r='6' fill='%231F4E79'/%3E%3Ccircle cx='13' cy='23' r='6' fill='%231F4E79'/%3E%3Ccircle cx='23' cy='23' r='5' fill='%231F4E79'/%3E%3Ccircle cx='23' cy='23' r='2' fill='%23FFFBF2'/%3E%3C/svg%3E"); background-size:20px 20px; background-position:center; border-radius:1.6rem; position:relative; box-shadow:0 30px 70px rgba(50,66,57,.28); border:1px solid rgba(31,78,121,.35); padding:20px; text-align:left; cursor:pointer; overflow:hidden; transform:scale(.94); opacity:0; animation:ticketIn .4s ease forwards; }
 @keyframes ticketIn{ to{ transform:scale(1); opacity:1; } }
 .boarding-pass-surface{ background:#FFF8EA; border-radius:1.05rem; overflow:hidden; box-shadow:inset 0 0 0 1px rgba(209,168,91,.4); }
 .boarding-pass-inner{ padding:1.6rem 1.5rem 1.2rem; }
@@ -108,8 +108,8 @@ body.intro-lock{ overflow:hidden; height:100vh; }
   .bp-col{ display:block; flex:1; min-width:0; }
   .bp-airline{ justify-content:center; flex-wrap:nowrap; margin-top:.3rem; }
   .bp-grid{ position:absolute; top:3.16rem; left:calc(50% + 1.1rem); width:calc(50% - 1.1rem); margin-top:0; }
-  .bp-route{ margin-top:5.55rem; }
-  .bp-invite{ position:absolute; top:17.91rem; left:0; width:calc(50% - 1.1rem); margin:0; }
+  .bp-route{ margin-top:3.43rem; }
+  .bp-invite{ position:absolute; top:15.79rem; left:0; width:calc(50% - 1.1rem); margin:0; }
   .boarding-pass-perforation{ border-top:none; border-left:2px dashed #E0C994; margin:1.3rem 0; width:0; }
   .boarding-pass-perforation::before,
   .boarding-pass-perforation::after{ left:0; top:0; }
