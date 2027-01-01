@@ -42,7 +42,7 @@
       <div class="intro-scroll">
         <div class="intro-ticket-wrap">
           <button type="button" id="introTicketBtn" class="boarding-pass" aria-label="點擊機票進入網站">
-            <div class="boarding-pass-band"></div>
+            <div class="boarding-pass-surface">
             <div class="boarding-pass-inner">
               <p class="bp-kicker">ELECTRONIC BOARDING PASS</p>
               <div class="bp-airline">
@@ -58,13 +58,13 @@
                 <div class="bp-city">
                   <p class="bp-code">TPE</p>
                   <p class="bp-city-name">台北桃園</p>
-                  <p class="bp-time-label">啟程 DEPARTURE<span>18:00</span></p>
+                  <div class="bp-flip"><span class="bp-flip-label">入席</span><span class="bp-flip-time">19:00</span></div>
                 </div>
                 <div class="bp-route-line"><i class="fa-solid fa-plane"></i></div>
                 <div class="bp-city">
                   <p class="bp-code">MFM</p>
                   <p class="bp-city-name">澳門</p>
-                  <p class="bp-time-label">抵達 ARRIVAL<span>19:00</span></p>
+                  <div class="bp-flip"><span class="bp-flip-label">開席</span><span class="bp-flip-time">20:00</span></div>
                 </div>
               </div>
               <div class="bp-divider"></div>
@@ -85,6 +85,7 @@
             <div class="boarding-pass-stub">
               <div class="bp-barcode"></div>
               <p class="bp-barcode-text">JQ2027 · 23JAN27 · TPE–MFM</p>
+            </div>
             </div>
           </button>
           <p class="intro-ticket-caption"><i class="fa-solid fa-hand-pointer mr-1"></i>輕觸機票，啟程前往婚禮現場</p>
