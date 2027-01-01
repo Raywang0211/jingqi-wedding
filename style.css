@@ -50,7 +50,7 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .intro-scroll{ min-height:100%; display:flex; flex-direction:column; align-items:center; }
 
 .intro-ticket-wrap{ display:flex; flex-direction:column; align-items:center; padding:3.4rem 1.25rem 1.5rem; width:100%; }
-.boarding-pass{ width:min(88vw,360px); background-color:#FFFBF2; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Crect width='32' height='32' fill='%23FFFBF2'/%3E%3Ccircle cx='0' cy='0' r='8' fill='none' stroke='%231F4E79' stroke-width='1.4'/%3E%3Ccircle cx='32' cy='0' r='8' fill='none' stroke='%231F4E79' stroke-width='1.4'/%3E%3Ccircle cx='0' cy='32' r='8' fill='none' stroke='%231F4E79' stroke-width='1.4'/%3E%3Ccircle cx='32' cy='32' r='8' fill='none' stroke='%231F4E79' stroke-width='1.4'/%3E%3Cpath d='M16 7 L18.5 14 L26 16 L18.5 18 L16 25 L13.5 18 L6 16 L13.5 14 Z' fill='%231F4E79'/%3E%3C/svg%3E"); background-size:30px 30px; border-radius:1.6rem; position:relative; box-shadow:0 30px 70px rgba(50,66,57,.28); border:1px solid rgba(31,78,121,.35); padding:13px; text-align:left; cursor:pointer; overflow:hidden; transform:scale(.94); opacity:0; animation:ticketIn .4s ease forwards; }
+.boarding-pass{ width:min(88vw,360px); background-color:#FFFBF2; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='36'%3E%3Crect width='72' height='36' fill='%23FFFBF2'/%3E%3Crect x='1' y='1' width='34' height='34' fill='none' stroke='%231F4E79' stroke-width='1'/%3E%3Cpath d='M18 6 L21.5 15 L31 18 L21.5 21 L18 30 L14.5 21 L5 18 L14.5 15 Z' fill='%231F4E79'/%3E%3Crect x='37' y='1' width='34' height='34' fill='none' stroke='%231F4E79' stroke-width='1'/%3E%3Ccircle cx='54' cy='18' r='10' fill='none' stroke='%231F4E79' stroke-width='2.2'/%3E%3Ccircle cx='54' cy='18' r='3.2' fill='%231F4E79'/%3E%3C/svg%3E"); background-size:48px 24px; border-radius:1.6rem; position:relative; box-shadow:0 30px 70px rgba(50,66,57,.28); border:1px solid rgba(31,78,121,.35); padding:15px; text-align:left; cursor:pointer; overflow:hidden; transform:scale(.94); opacity:0; animation:ticketIn .4s ease forwards; }
 @keyframes ticketIn{ to{ transform:scale(1); opacity:1; } }
 .boarding-pass-surface{ background:#FFF8EA; border-radius:1.05rem; overflow:hidden; box-shadow:inset 0 0 0 1px rgba(209,168,91,.4); }
 .boarding-pass-inner{ padding:1.6rem 1.5rem 1.2rem; }
@@ -63,21 +63,22 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .bp-class-badge{ font-size:.56rem; letter-spacing:.12em; color:#B8862E; border:1px solid #D1A85B; border-radius:999px; padding:.2rem .55rem; white-space:nowrap; }
 .bp-divider{ width:2.6rem; height:1px; background:#E0C994; margin:.9rem auto; }
 .bp-grid{ display:grid; grid-template-columns:1fr 1fr; gap:.8rem; }
+.bp-grid > div{ min-width:0; }
 .bp-label{ font-size:.6rem; letter-spacing:.12em; color:#9CA89A; }
-.bp-value{ font-family:'Noto Serif TC',serif; font-size:1.1rem; font-weight:700; color:#35413B; margin-top:.15rem; letter-spacing:.04em; }
-.bp-route{ display:flex; align-items:center; justify-content:space-between; gap:.4rem; margin-top:1.3rem; }
+.bp-value{ font-family:'Noto Serif TC',serif; font-size:.95rem; font-weight:700; color:#35413B; margin-top:.15rem; letter-spacing:.02em; }
+.bp-route{ display:flex; align-items:center; justify-content:space-between; gap:.4rem; margin-top:.6rem; }
 .bp-city{ flex:1; text-align:center; }
 .bp-code{ font-family:'Noto Serif TC',serif; font-size:1.5rem; font-weight:700; color:#35413B; letter-spacing:.03em; line-height:1; }
 .bp-city-name{ font-size:.62rem; color:#9CA89A; margin-top:.3rem; }
-.bp-flip{ display:inline-flex; flex-direction:column; align-items:center; gap:.35rem; margin-top:.7rem; }
-.bp-flip-label{ font-size:.58rem; letter-spacing:.2em; color:#9CA89A; }
+.bp-flip{ display:inline-flex; flex-direction:column; align-items:center; gap:.35rem; margin-top:0; }
+.bp-flip-label{ font-size:.56rem; letter-spacing:.12em; color:#9CA89A; }
 .bp-flip-time{ display:inline-flex; align-items:center; gap:2px; perspective:260px; }
 .flip-digit{ display:inline-flex; align-items:center; justify-content:center; width:1.05rem; height:1.5rem; background:#1C1C1C; color:#F4EFDF; font-family:'Courier New',monospace; font-weight:700; font-size:1rem; border-radius:.2rem; position:relative; box-shadow:0 2px 4px rgba(0,0,0,.25), inset 0 0 0 1px rgba(255,255,255,.06); transition:transform .09s linear; }
 .flip-digit::after{ content:""; position:absolute; left:2px; right:2px; top:50%; height:1px; background:rgba(0,0,0,.45); pointer-events:none; }
 .flip-colon{ display:inline-flex; align-items:center; justify-content:center; width:.3rem; color:#F4EFDF; font-family:'Courier New',monospace; font-weight:700; font-size:1rem; }
 .bp-route-line{ flex:none; width:3.2rem; height:1px; background:repeating-linear-gradient(90deg,#C7D9E3 0 6px,transparent 6px 11px); position:relative; }
 .bp-route-line i{ position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#1F4E79; background:#FFF8EA; font-size:1rem; padding:0 .25rem; }
-.bp-couple{ display:flex; justify-content:space-between; gap:1rem; text-align:center; margin-top:.4rem; }
+.bp-couple{ display:flex; justify-content:space-between; gap:1rem; text-align:center; margin-top:1.3rem; }
 .bp-person{ flex:1; }
 .bp-role{ font-size:.64rem; letter-spacing:.2em; color:#9CA89A; }
 .bp-name{ font-family:'Noto Serif TC',serif; font-size:1.8rem; color:#222222; margin-top:.3rem; font-weight:700; letter-spacing:.02em; }
@@ -87,7 +88,7 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .bp-invite span:not(.bp-invite-badges){ flex:1; height:1px; background:#E0C994; }
 .bp-invite-badges{ display:flex; gap:.35rem; flex:none; }
 .bp-invite-badges em{ font-style:normal; width:1.5rem; height:1.5rem; border-radius:50%; border:1px solid #D1A85B; color:#B8862E; font-size:.68rem; display:grid; place-items:center; }
-.bp-script-date{ font-family:'Dancing Script',cursive; font-size:2.1rem; color:#B8862E; text-align:center; margin-top:.2rem; }
+.bp-script-date{ font-family:'Dancing Script',cursive; font-size:2.1rem; color:#B8862E; text-align:center; margin-top:1.3rem; }
 .bp-venue{ text-align:center; font-size:.78rem; font-weight:600; color:#1F4E79; margin-top:.75rem; }
 .bp-venue-en{ text-align:center; font-size:.58rem; color:#9CA89A; margin-top:.1rem; font-style:italic; }
 .boarding-pass-perforation{ border-top:2px dashed #E0C994; margin:0 1.2rem; }
