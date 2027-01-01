@@ -102,7 +102,7 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .bp-stub-photo{ display:none; }
 
 @media (min-width:760px){
-  .boarding-pass{ width:min(92vw,860px); padding:38px; background-size:36px 36px; }
+  .boarding-pass{ width:min(92vw,860px); padding:24px; background-size:22px 22px; }
   .boarding-pass-surface{ display:flex; flex-direction:row; align-items:stretch; }
   .boarding-pass-inner{ flex:1; display:flex; gap:2.2rem; padding:1.9rem 2.1rem; position:relative; }
   .bp-col{ display:block; flex:1; min-width:0; }
