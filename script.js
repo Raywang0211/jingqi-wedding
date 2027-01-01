@@ -11,9 +11,15 @@
   document.body.classList.add('intro-lock');
 
   const introPhotoImg = document.getElementById('introWeddingPhoto');
-  if (introPhotoImg && introPhotoImg.dataset.photos) {
-    const photos = introPhotoImg.dataset.photos.split(',').map(s => s.trim()).filter(Boolean);
-    if (photos.length) introPhotoImg.src = photos[Math.floor(Math.random() * photos.length)];
+  const introPhotoStubImg = document.getElementById('introWeddingPhotoStub');
+  const photoSourceEl = introPhotoImg || introPhotoStubImg;
+  if (photoSourceEl && photoSourceEl.dataset.photos) {
+    const photos = photoSourceEl.dataset.photos.split(',').map(s => s.trim()).filter(Boolean);
+    if (photos.length) {
+      const chosenPhoto = photos[Math.floor(Math.random() * photos.length)];
+      if (introPhotoImg) introPhotoImg.src = chosenPhoto;
+      if (introPhotoStubImg) introPhotoStubImg.src = chosenPhoto;
+    }
   }
 
   const flipTimeEls = Array.from(document.querySelectorAll('.bp-flip-time'));
