@@ -50,7 +50,7 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .intro-scroll{ min-height:100%; display:flex; flex-direction:column; align-items:center; }
 
 .intro-ticket-wrap{ display:flex; flex-direction:column; align-items:center; padding:3.4rem 1.25rem 1.5rem; width:100%; }
-.boarding-pass{ width:min(88vw,360px); background-color:#FFFBF2; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='36'%3E%3Crect width='72' height='36' fill='%23FFFBF2'/%3E%3Crect x='1' y='1' width='34' height='34' fill='none' stroke='%231F4E79' stroke-width='1'/%3E%3Cpath d='M18 6 L21.5 15 L31 18 L21.5 21 L18 30 L14.5 21 L5 18 L14.5 15 Z' fill='%231F4E79'/%3E%3Crect x='37' y='1' width='34' height='34' fill='none' stroke='%231F4E79' stroke-width='1'/%3E%3Ccircle cx='54' cy='18' r='10' fill='none' stroke='%231F4E79' stroke-width='2.2'/%3E%3Ccircle cx='54' cy='18' r='3.2' fill='%231F4E79'/%3E%3C/svg%3E"); background-size:48px 24px; border-radius:1.6rem; position:relative; box-shadow:0 30px 70px rgba(50,66,57,.28); border:1px solid rgba(31,78,121,.35); padding:15px; text-align:left; cursor:pointer; overflow:hidden; transform:scale(.94); opacity:0; animation:ticketIn .4s ease forwards; }
+.boarding-pass{ width:min(88vw,360px); background-color:#FFFBF2; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='36'%3E%3Crect width='72' height='36' fill='%23FFFBF2'/%3E%3Crect x='1' y='1' width='34' height='34' fill='none' stroke='%231F4E79' stroke-width='1'/%3E%3Cpath d='M18 6 L21.5 15 L31 18 L21.5 21 L18 30 L14.5 21 L5 18 L14.5 15 Z' fill='%231F4E79'/%3E%3Crect x='37' y='1' width='34' height='34' fill='none' stroke='%231F4E79' stroke-width='1'/%3E%3Ccircle cx='54' cy='18' r='10' fill='none' stroke='%231F4E79' stroke-width='2.2'/%3E%3Ccircle cx='54' cy='18' r='3.2' fill='%231F4E79'/%3E%3C/svg%3E"); background-size:32px 16px; border-radius:1.6rem; position:relative; box-shadow:0 30px 70px rgba(50,66,57,.28); border:1px solid rgba(31,78,121,.35); padding:20px; text-align:left; cursor:pointer; overflow:hidden; transform:scale(.94); opacity:0; animation:ticketIn .4s ease forwards; }
 @keyframes ticketIn{ to{ transform:scale(1); opacity:1; } }
 .boarding-pass-surface{ background:#FFF8EA; border-radius:1.05rem; overflow:hidden; box-shadow:inset 0 0 0 1px rgba(209,168,91,.4); }
 .boarding-pass-inner{ padding:1.6rem 1.5rem 1.2rem; }
@@ -106,18 +106,19 @@ body.intro-lock{ overflow:hidden; height:100vh; }
   .boarding-pass-surface{ display:flex; flex-direction:row; align-items:stretch; }
   .boarding-pass-inner{ flex:1; display:flex; gap:2.2rem; padding:1.9rem 2.1rem; position:relative; }
   .bp-col{ display:block; flex:1; min-width:0; }
-  .bp-airline{ justify-content:flex-start; margin-top:.3rem; }
+  .bp-airline{ justify-content:center; flex-wrap:nowrap; margin-top:.3rem; }
   .bp-grid{ position:absolute; top:3.16rem; left:calc(50% + 1.1rem); width:calc(50% - 1.1rem); margin-top:0; }
   .bp-route{ margin-top:5.55rem; }
+  .bp-invite{ position:absolute; top:17.91rem; left:0; width:calc(50% - 1.1rem); margin:0; }
   .boarding-pass-perforation{ border-top:none; border-left:2px dashed #E0C994; margin:1.3rem 0; width:0; }
   .boarding-pass-perforation::before,
   .boarding-pass-perforation::after{ left:0; top:0; }
   .boarding-pass-perforation::before{ top:-1.3rem; }
   .boarding-pass-perforation::after{ left:0; top:calc(100% + 1.3rem); }
-  .boarding-pass-stub{ flex:none; width:180px; padding:1rem 1rem 1rem 0; display:flex; flex-direction:column; justify-content:center; }
+  .boarding-pass-stub{ flex:none; width:180px; padding:1rem; display:flex; flex-direction:column; justify-content:center; }
   .bp-barcode{ margin:0 .2rem; }
   .bp-stub-ticket{ display:none; }
-  .bp-stub-photo{ display:block; flex:1; min-height:0; border-radius:0 1rem 1rem 0; overflow:hidden; box-shadow:inset 0 0 0 1px rgba(31,78,121,.3); background:linear-gradient(160deg,#DCE7E2,#C7D6CE); }
+  .bp-stub-photo{ display:block; flex:1; min-height:0; border-radius:1rem; overflow:hidden; box-shadow:inset 0 0 0 1px rgba(31,78,121,.3); background:linear-gradient(160deg,#DCE7E2,#C7D6CE); }
   .bp-stub-photo img{ width:100%; height:100%; object-fit:cover; display:block; }
 }
 .intro-ticket-caption{ margin-top:1.1rem; font-size:.74rem; letter-spacing:.1em; color:#8A7A5A; display:flex; align-items:center; gap:.3rem; }
