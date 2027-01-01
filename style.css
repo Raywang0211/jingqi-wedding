@@ -61,12 +61,11 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .bp-airline-name i{ color:#1F4E79; font-size:.78rem; }
 .bp-airline-zh{ font-weight:500; color:#76866C; font-size:.74rem; }
 .bp-class-badge{ font-size:.56rem; letter-spacing:.12em; color:#B8862E; border:1px solid #D1A85B; border-radius:999px; padding:.2rem .55rem; white-space:nowrap; }
-.bp-divider{ width:2.6rem; height:1px; background:#E0C994; margin:.9rem auto; }
-.bp-grid{ display:grid; grid-template-columns:1fr 1fr; gap:.8rem; }
+.bp-grid{ display:grid; grid-template-columns:1fr 1fr; gap:.8rem; margin-top:1rem; text-align:center; }
 .bp-grid > div{ min-width:0; }
 .bp-label{ font-size:.6rem; letter-spacing:.12em; color:#9CA89A; }
 .bp-value{ font-family:'Noto Serif TC',serif; font-size:.95rem; font-weight:700; color:#35413B; margin-top:.15rem; letter-spacing:.02em; }
-.bp-route{ display:flex; align-items:center; justify-content:space-between; gap:.4rem; margin-top:.6rem; }
+.bp-route{ display:flex; align-items:center; justify-content:space-between; gap:.4rem; margin-top:1rem; }
 .bp-city{ flex:1; text-align:center; }
 .bp-code{ font-family:'Noto Serif TC',serif; font-size:1.5rem; font-weight:700; color:#35413B; letter-spacing:.03em; line-height:1; }
 .bp-city-name{ font-size:.62rem; color:#9CA89A; margin-top:.3rem; }
@@ -75,7 +74,7 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .bp-flip-time{ display:inline-flex; align-items:center; gap:2px; perspective:260px; }
 .flip-digit{ display:inline-flex; align-items:center; justify-content:center; width:1.05rem; height:1.5rem; background:#1C1C1C; color:#F4EFDF; font-family:'Courier New',monospace; font-weight:700; font-size:1rem; border-radius:.2rem; position:relative; box-shadow:0 2px 4px rgba(0,0,0,.25), inset 0 0 0 1px rgba(255,255,255,.06); transition:transform .09s linear; }
 .flip-digit::after{ content:""; position:absolute; left:2px; right:2px; top:50%; height:1px; background:rgba(0,0,0,.45); pointer-events:none; }
-.flip-colon{ display:inline-flex; align-items:center; justify-content:center; width:.3rem; color:#F4EFDF; font-family:'Courier New',monospace; font-weight:700; font-size:1rem; }
+.flip-colon{ display:inline-flex; align-items:center; justify-content:center; width:.3rem; color:#35413B; font-family:'Courier New',monospace; font-weight:700; font-size:1rem; }
 .bp-route-line{ flex:none; width:3.2rem; height:1px; background:repeating-linear-gradient(90deg,#C7D9E3 0 6px,transparent 6px 11px); position:relative; }
 .bp-route-line i{ position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#1F4E79; background:#FFF8EA; font-size:1rem; padding:0 .25rem; }
 .bp-couple{ display:flex; justify-content:space-between; gap:1rem; text-align:center; margin-top:1.3rem; }
@@ -83,6 +82,7 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .bp-role{ font-size:.64rem; letter-spacing:.2em; color:#9CA89A; }
 .bp-name{ font-family:'Noto Serif TC',serif; font-size:1.8rem; color:#222222; margin-top:.3rem; font-weight:700; letter-spacing:.02em; }
 .bp-parents{ display:flex; justify-content:space-between; gap:1rem; text-align:center; margin-top:1rem; font-size:.7rem; color:#7D8B76; }
+.bp-parents > div{ flex:1; min-width:0; }
 .bp-parent-name{ margin-top:.15rem; color:#4A564A; }
 .bp-invite{ display:flex; align-items:center; justify-content:center; gap:.6rem; margin:1.1rem 0; }
 .bp-invite span:not(.bp-invite-badges){ flex:1; height:1px; background:#E0C994; }
@@ -91,7 +91,11 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 .bp-script-date{ font-family:'Dancing Script',cursive; font-size:2.1rem; color:#B8862E; text-align:center; margin-top:1.3rem; }
 .bp-venue{ text-align:center; font-size:.78rem; font-weight:600; color:#1F4E79; margin-top:.75rem; }
 .bp-venue-en{ text-align:center; font-size:.58rem; color:#9CA89A; margin-top:.1rem; font-style:italic; }
-.boarding-pass-perforation{ border-top:2px dashed #E0C994; margin:0 1.2rem; }
+.boarding-pass-perforation{ border-top:2px dashed #E0C994; margin:0 1.2rem; position:relative; }
+.boarding-pass-perforation::before,
+.boarding-pass-perforation::after{ content:""; position:absolute; width:16px; height:16px; border-radius:50%; background:#FFFBF2; border:1.5px solid #D1A85B; box-shadow:inset 0 1px 2px rgba(0,0,0,.15); top:0; transform:translate(-50%,-50%); }
+.boarding-pass-perforation::before{ left:-1.2rem; }
+.boarding-pass-perforation::after{ left:calc(100% + 1.2rem); }
 .boarding-pass-stub{ padding:1rem 0 1.2rem; }
 .bp-barcode{ height:2.1rem; margin:0 1.8rem; background:repeating-linear-gradient(90deg,#1F4E79 0 2px,transparent 2px 5px,#1F4E79 7px 8px,transparent 8px 13px,#1F4E79 13px 16px,transparent 16px 20px); opacity:.55; }
 .bp-barcode-text{ text-align:center; font-size:.58rem; letter-spacing:.16em; color:#9CA89A; margin-top:.55rem; }
@@ -102,13 +106,15 @@ body.intro-lock{ overflow:hidden; height:100vh; }
   .boarding-pass-surface{ display:flex; flex-direction:row; align-items:stretch; }
   .boarding-pass-inner{ flex:1; display:flex; gap:2.2rem; padding:1.9rem 2.1rem; }
   .bp-col{ display:block; flex:1; min-width:0; }
-  .bp-col-left .bp-divider{ margin:.9rem 0 0; }
-  .bp-col-right .bp-divider{ margin:0 0 .9rem; }
   .boarding-pass-perforation{ border-top:none; border-left:2px dashed #E0C994; margin:1.3rem 0; width:0; }
-  .boarding-pass-stub{ flex:none; width:180px; padding:1rem; display:flex; flex-direction:column; justify-content:center; }
+  .boarding-pass-perforation::before,
+  .boarding-pass-perforation::after{ left:0; top:0; }
+  .boarding-pass-perforation::before{ top:-1.3rem; }
+  .boarding-pass-perforation::after{ left:0; top:calc(100% + 1.3rem); }
+  .boarding-pass-stub{ flex:none; width:180px; padding:1rem 1rem 1rem 0; display:flex; flex-direction:column; justify-content:center; }
   .bp-barcode{ margin:0 .2rem; }
   .bp-stub-ticket{ display:none; }
-  .bp-stub-photo{ display:block; flex:1; min-height:0; border-radius:1rem; overflow:hidden; box-shadow:inset 0 0 0 1px rgba(31,78,121,.3); background:linear-gradient(160deg,#DCE7E2,#C7D6CE); }
+  .bp-stub-photo{ display:block; flex:1; min-height:0; border-radius:0 1rem 1rem 0; overflow:hidden; box-shadow:inset 0 0 0 1px rgba(31,78,121,.3); background:linear-gradient(160deg,#DCE7E2,#C7D6CE); }
   .bp-stub-photo img{ width:100%; height:100%; object-fit:cover; display:block; }
 }
 .intro-ticket-caption{ margin-top:1.1rem; font-size:.74rem; letter-spacing:.1em; color:#8A7A5A; display:flex; align-items:center; gap:.3rem; }
