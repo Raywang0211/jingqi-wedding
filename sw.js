@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jingqi-wedding-v21';
+const CACHE_NAME = 'jingqi-wedding-v22';
 const ASSETS = [
   './',
   './index.html',
@@ -51,15 +51,12 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   event.respondWith(
-    caches.match(event.request).then(cached => {
-      const fetchPromise = fetch(event.request).then(networkResponse => {
-        if (networkResponse && networkResponse.status === 200 && event.request.url.startsWith(self.location.origin)) {
-          const clone = networkResponse.clone();
-          caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
-        }
-        return networkResponse;
-      }).catch(() => cached);
-      return cached || fetchPromise;
-    })
+    fetch(event.request).then(networkResponse => {
+      if (networkResponse && networkResponse.status === 200 && event.request.url.startsWith(self.location.origin)) {
+        const clone = networkResponse.clone();
+        caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
+      }
+      return networkResponse;
+    }).catch(() => caches.match(event.request))
   );
 });
