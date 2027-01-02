@@ -84,6 +84,61 @@
   });
 })();
 
+/* ===== Departure Countdown (main page) ===== */
+(function initCountdown(){
+  const wrap = document.getElementById('weddingCountdown');
+  if (!wrap) return;
+  const target = new Date(wrap.dataset.target).getTime();
+  const heading = document.getElementById('countdownHeading');
+
+  const digitRefs = {};
+  Array.from(wrap.querySelectorAll('.countdown-flip-time')).forEach(el => {
+    const count = parseInt(el.dataset.digits, 10) || 2;
+    const spans = [];
+    for (let i = 0; i < count; i++) {
+      const span = document.createElement('span');
+      span.className = 'cd-digit';
+      span.textContent = '0';
+      el.appendChild(span);
+      spans.push(span);
+    }
+    digitRefs[el.dataset.unit] = spans;
+  });
+
+  function setDigits(spans, value) {
+    const str = String(Math.max(0, value)).padStart(spans.length, '0').slice(-spans.length);
+    str.split('').forEach((ch, i) => {
+      const span = spans[i];
+      if (span.textContent !== ch) {
+        span.textContent = ch;
+        span.classList.remove('flip-pulse');
+        void span.offsetWidth;
+        span.classList.add('flip-pulse');
+      }
+    });
+  }
+
+  function tick() {
+    const diff = target - Date.now();
+    if (diff <= 0) {
+      setDigits(digitRefs.days, 0);
+      setDigits(digitRefs.hours, 0);
+      setDigits(digitRefs.minutes, 0);
+      setDigits(digitRefs.seconds, 0);
+      if (heading) heading.textContent = '祝福正在進行中';
+      return;
+    }
+    const totalSeconds = Math.floor(diff / 1000);
+    setDigits(digitRefs.days, Math.floor(totalSeconds / 86400));
+    setDigits(digitRefs.hours, Math.floor((totalSeconds % 86400) / 3600));
+    setDigits(digitRefs.minutes, Math.floor((totalSeconds % 3600) / 60));
+    setDigits(digitRefs.seconds, totalSeconds % 60);
+  }
+
+  tick();
+  setInterval(tick, 1000);
+})();
+
 const STORAGE_KEY = 'jingqiWeddingApp_v1';
 const defaultData = { memo:'', myFlights:[] };
 let data;

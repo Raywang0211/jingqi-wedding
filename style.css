@@ -136,3 +136,19 @@ body.intro-lock{ overflow:hidden; height:100vh; }
 @media (min-width:760px){
   .intro-scroll-hint, .intro-photo-section{ display:none; }
 }
+
+/* ===== Departure Countdown (main page) ===== */
+.countdown-flip-wrap{ display:flex; align-items:flex-start; gap:.5rem; }
+.countdown-group{ display:flex; flex-direction:column; align-items:center; gap:.4rem; }
+.countdown-flip-time{ display:inline-flex; gap:3px; }
+.countdown-unit-label{ font-size:.58rem; letter-spacing:.1em; color:#76866C; white-space:nowrap; }
+.countdown-flip-sep{ font-size:1.4rem; font-weight:700; color:#35413B; line-height:1; margin-top:.5rem; }
+.cd-digit{ display:inline-flex; align-items:center; justify-content:center; width:1.7rem; height:2.3rem; background:#1C1C1C; color:#F4EFDF; font-family:'Courier New',monospace; font-weight:700; font-size:1.5rem; border-radius:.3rem; position:relative; box-shadow:0 2px 4px rgba(0,0,0,.25), inset 0 0 0 1px rgba(255,255,255,.06); }
+.cd-digit::after{ content:""; position:absolute; left:3px; right:3px; top:50%; height:1px; background:rgba(0,0,0,.45); pointer-events:none; }
+@keyframes cdFlip{ 0%{ transform:rotateX(-90deg); } 60%{ transform:rotateX(12deg); } 100%{ transform:rotateX(0deg); } }
+.cd-digit.flip-pulse{ animation:cdFlip .35s ease; }
+@media (max-width:480px){
+  .countdown-flip-wrap{ gap:.35rem; }
+  .cd-digit{ width:1.4rem; height:1.9rem; font-size:1.2rem; }
+  .countdown-flip-sep{ font-size:1.1rem; margin-top:.35rem; }
+}
